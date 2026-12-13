@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#082f28" />
+    <meta
+      name="description"
+      content="Join Vinu Ramachandran and Anjali as they celebrate their Kerala Hindu wedding on Sunday, 14 February 2027."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vinu & Anjali | Wedding Invitation" />
+    <meta
+      property="og:description"
+      content="With joyful hearts, Vinu and Anjali invite you to celebrate their wedding on 14 February 2027."
+    />
+    <title>Vinu & Anjali | 14 February 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&family=Noto+Serif+Malayalam:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="is-locked">
+    <a class="skip-link" href="#invitation">Skip to invitation</a>
+
+    <section class="welcome" id="welcome" aria-label="Open the wedding invitation">
+      <div class="door door--left" aria-hidden="true"></div>
+      <div class="door door--right" aria-hidden="true"></div>
+      <div class="welcome__shade" aria-hidden="true"></div>
+      <div class="welcome__card">
+        <div class="welcome__eyebrow"><span></span> Wedding invitation <span></span></div>
+        <p class="malayalam">ശുഭമസ്തു</p>
+        <h1>Vinu <i>&</i> Anjali</h1>
+        <p class="welcome__date">14 · 02 · 2027</p>
+        <button class="open-button" id="openInvitation" type="button">
+          <span class="open-button__icon" aria-hidden="true">✦</span>
+          Open the invitation
+        </button>
+        <p class="welcome__hint">Tap to enter with music</p>
+      </div>
+    </section>
+
+    <div class="petal-layer" id="petalLayer" aria-hidden="true">
+      <canvas id="petalCanvas"></canvas>
+      <div class="flower-popper flower-popper--left">
+        <span class="flower-popper__muzzle"></span>
+        <span class="flower-popper__body"></span>
+      </div>
+      <div class="flower-popper flower-popper--right">
+        <span class="flower-popper__muzzle"></span>
+        <span class="flower-popper__body"></span>
+      </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <a class="monogram" href="#home" aria-label="Vinu and Anjali home">V<span>&</span>A</a>
+      <nav aria-label="Main navigation">
+        <a href="#story">Our day</a>
+        <a href="#details">Details</a>
+        <a href="#venue">Venue</a>
+      </nav>
+      <button class="sound-button" id="soundButton" type="button" aria-pressed="false" aria-label="Play music">
+        <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="sound-label">Music</span>
+      </button>
+    </header>
+
+    <main id="invitation">
+      <section class="hero" id="home">
+        <div class="hero__pattern" aria-hidden="true"></div>
+        <div class="mobile-hero-heading reveal">
+          <p class="overline">Wedding invitation</p>
+          <h2>Vinu <em>&</em> Anjali</h2>
+        </div>
+        <div class="hero__copy reveal">
+          <p class="overline">Together with our families</p>
+          <p class="malayalam malayalam--dark">ഓം ഗണപതയേ നമഃ</p>
+          <h2>Two hearts.<br />One sacred <em>beginning.</em></h2>
+          <p class="hero__intro">
+            With joyful hearts, we invite you to share in the happiness as we begin
+            our life together, surrounded by love, blessings and family.
+          </p>
+          <div class="hero__date-line">
+            <span>Sunday</span>
+            <strong>14</strong>
+            <span>February 2027</span>
+          </div>
+          <a class="text-link" href="#details">View the celebration</a>
+        </div>
+
+        <div class="portraits reveal" aria-label="Portraits of Vinu and Anjali">
+          <figure class="portrait portrait--vinu">
+            <div class="portrait__frame"><img src="assets/vinu.png" alt="Vinu Ramachandran smiling" /></div>
+            <figcaption><span>The groom</span>Vinu Ramachandran</figcaption>
+          </figure>
+          <div class="portraits__mark" aria-hidden="true"><span>V</span><i>&</i><span>A</span></div>
+          <figure class="portrait portrait--anjali">
+            <div class="portrait__frame"><img src="assets/anjali.png" alt="Anjali smiling" /></div>
+            <figcaption><span>The bride</span>Anjali</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="countdown-section" id="story" aria-label="Wedding countdown">
+        <div class="countdown-section__copy reveal">
+          <p class="overline overline--light">A day written in the stars</p>
+          <h2>Until we say<br /><em>“I do”</em></h2>
+          <p>Every moment brings us closer to a day we cannot wait to share with you.</p>
+        </div>
+        <div class="countdown reveal" role="timer" aria-live="polite">
+          <div><strong id="days">00</strong><span>Days</span></div>
+          <div><strong id="hours">00</strong><span>Hours</span></div>
+          <div><strong id="minutes">00</strong><span>Minutes</span></div>
+          <div><strong id="seconds">00</strong><span>Seconds</span></div>
+        </div>
+        <div class="lamp-line" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+      </section>
+
+      <section class="details" id="details">
+        <div class="details__heading reveal">
+          <p class="overline">The wedding day</p>
+          <h2>Come, bless our<br /><em>new beginning</em></h2>
+        </div>
+        <div class="detail-card detail-card--date reveal">
+          <p class="detail-card__label">When</p>
+          <div class="calendar-date">
+            <span>February</span>
+            <strong>14</strong>
+            <span>Sunday · 2027</span>
+          </div>
+          <p>Save the day for a celebration filled with sacred traditions, family and joy.</p>
+          <button class="pill-button" id="addCalendar" type="button">Add to calendar</button>
+        </div>
+        <div class="detail-card detail-card--venue reveal" id="venue">
+          <p class="detail-card__label">Where</p>
+          <div class="venue-mark" aria-hidden="true">⌖</div>
+          <h3>Wedding venue</h3>
+          <p>Open the location in Google Maps for the venue address and directions.</p>
+          <a
+            class="pill-button pill-button--light"
+            href="https://maps.app.goo.gl/ShXw5GcYE9skcdmD7"
+            target="_blank"
+            rel="noreferrer"
+          >Open in Google Maps</a>
+        </div>
+      </section>
+
+      <section class="blessing">
+        <div class="blessing__art" aria-hidden="true">
+          <span class="blessing__arch"></span>
+          <span class="blessing__lamp">♨</span>
+        </div>
+        <div class="blessing__copy reveal">
+          <p class="malayalam malayalam--gold">സ്നേഹപൂർവ്വം സ്വാഗതം</p>
+          <p class="overline">Your presence is our gift</p>
+          <h2>We would be honoured<br />to celebrate with you.</h2>
+          <p>
+            Please bring your smiles, your blessings and your dancing shoes.
+            We cannot wait to make beautiful memories together.
+          </p>
+          <div class="blessing__actions">
+            <button class="pill-button pill-button--gold" id="shareInvite" type="button">Share invitation</button>
+            <button class="petal-button" id="replayPetals" type="button">Celebrate again</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer__monogram">V <span>&</span> A</div>
+      <p>14 February 2027 · Kerala</p>
+      <p class="footer__note">Made with love for our favourite people</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <audio id="weddingSong" src="assets/wedding-song.mp3" preload="auto" loop playsinline></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
